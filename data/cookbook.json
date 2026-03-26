@@ -1,0 +1,52 @@
+[
+  {
+    "id": "issue_001",
+    "title": "Outlook crash in Citrix session",
+    "issue_type": "application_crash",
+    "applicable_environment": "Citrix VDI",
+
+    "user_instructions": [
+      "Save any open work if possible",
+      "Close and reopen Outlook",
+      "Log off and reconnect to Citrix workspace",
+      "Check internet connectivity"
+    ],
+
+    "engineer_runbook": [
+      "Check user session status in Citrix Director",
+      "Verify host server load (CTX-HOST-01)",
+      "Restart Outlook process in user session",
+      "Check event logs for error code CTX-OUTLOOK-CRASH-500",
+      "If persistent, restart VDI instance"
+    ],
+
+    "related_error_codes": [
+      "CTX-OUTLOOK-CRASH-500"
+    ]
+  },
+  {
+    "id": "issue_002",
+    "title": "VDI session freeze due to network latency",
+    "issue_type": "network_issue",
+    "applicable_environment": "Citrix VDI",
+
+    "user_instructions": [
+      "Wait for 1-2 minutes to see if session recovers",
+      "Disconnect and reconnect to session",
+      "Restart local internet connection",
+      "Switch to a stable network if possible"
+    ],
+
+    "engineer_runbook": [
+      "Check network latency metrics",
+      "Inspect Citrix session logs",
+      "Validate backend connectivity",
+      "Restart affected session",
+      "Escalate if latency > 500ms persists"
+    ],
+
+    "related_error_codes": [
+      "CTX-NETWORK-TIMEOUT"
+    ]
+  }
+]

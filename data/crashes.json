@@ -1,0 +1,34 @@
+[
+  {
+    "id": "crash_001",
+    "timestamp": "2026-03-26T10:15:30Z",
+    "user_id": "user_001",
+    "system_id": "VDI-AP-1023",
+    "session_id": "CTX-SES-889201",
+    "environment": "Citrix VDI",
+    "host_server": "CTX-HOST-01",
+    "application": "Outlook",
+    "severity": "high",
+    "error_code": "CTX-OUTLOOK-CRASH-500",
+    "error_message": "Outlook not responding in virtual session",
+    "session_state": "Disconnected",
+    "latency_ms": 320,
+    "resolved": false
+  },
+  {
+    "id": "crash_002",
+    "timestamp": "2026-03-25T08:05:10Z",
+    "user_id": "user_002",
+    "system_id": "VDI-AP-1045",
+    "session_id": "CTX-SES-889245",
+    "environment": "Citrix VDI",
+    "host_server": "CTX-HOST-02",
+    "application": "Chrome",
+    "severity": "critical",
+    "error_code": "CTX-NETWORK-TIMEOUT",
+    "error_message": "Session freeze due to network timeout",
+    "session_state": "Frozen",
+    "latency_ms": 850,
+    "resolved": true
+  }
+]

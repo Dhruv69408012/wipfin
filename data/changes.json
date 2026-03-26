@@ -1,0 +1,24 @@
+[
+  {
+    "id": "change_001",
+    "timestamp": "2026-03-26T11:00:00Z",
+    "crash_id": "crash_001",
+    "author": "citrix_support_team",
+    "service": "outlook-vdi",
+    "change_type": "incident_fix",
+    "description": "Restarted user session and cleared Outlook cache for CTX-SES-889201",
+    "root_cause": "High session latency causing application freeze",
+    "status": "resolved"
+  },
+  {
+    "id": "change_002",
+    "timestamp": "2026-03-25T09:00:00Z",
+    "crash_id": "crash_002",
+    "author": "network_team",
+    "service": "vdi-network",
+    "change_type": "network_fix",
+    "description": "Optimized routing to reduce latency for affected host CTX-HOST-02",
+    "root_cause": "Network congestion spike",
+    "status": "resolved"
+  }
+]

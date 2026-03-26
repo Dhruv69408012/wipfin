@@ -1,0 +1,108 @@
+[
+  {
+    "report_id": "report_1774492179",
+    "generated_at": "2026-03-26T07:59:39.357245",
+    "severity": "critical",
+    "user_details": {
+      "id": "user_002",
+      "name": "Sneha Reddy",
+      "email": "sneha@example.com",
+      "role": "employee",
+      "system_id": "VDI-AP-1045",
+      "session_id": "CTX-SES-889245",
+      "created_at": "2026-02-10T09:20:00Z",
+      "active": true
+    },
+    "issue_summary": "Session has been freezing continuously for a while now",
+    "duration": {
+      "detected": false,
+      "message": "Could not determine issue duration"
+    },
+    "crash_details": [
+      {
+        "id": "crash_002",
+        "timestamp": "2026-03-25T08:05:10Z",
+        "user_id": "user_002",
+        "system_id": "VDI-AP-1045",
+        "session_id": "CTX-SES-889245",
+        "environment": "Citrix VDI",
+        "host_server": "CTX-HOST-02",
+        "application": "Chrome",
+        "severity": "critical",
+        "error_code": "CTX-NETWORK-TIMEOUT",
+        "error_message": "Session freeze due to network timeout",
+        "session_state": "Frozen",
+        "latency_ms": 850,
+        "resolved": true
+      }
+    ],
+    "root_cause_analysis": {
+      "raw_output": "```json\n{\n  \"root_cause\": \"Network congestion spike\",\n  \"confidence\": \"medium\",\n  \"change_impact\": \"Optimized routing to reduce latency for affected host CTX-HOST-02 did not resolve the issue\",\n  \"failure_pattern\": \"Change after crash \u2192 fix attempt, but session remains frozen\",\n  \"key_observations\": [\n    \"Chrome application crashed with CTX-NETWORK-TIMEOUT error code\",\n    \"Session state was frozen at the time of crash\",\n    \"High latency of 850ms observed\",\n    \"Change to optimize routing was made 54.83 minutes after the crash, but issue persists\"\n  ],\n  \"recommended_fix\": [\n    \"Investigate and address the underlying network congestion issue\",\n    \"Verify the effectiveness of the optimized routing change\",\n    \"Consider additional changes to improve session stability and performance\"\n  ]\n}\n```"
+    },
+    "engineer_actions": [
+      {
+        "issue": "VDI session freeze due to network latency",
+        "steps": [
+          "Check network latency metrics",
+          "Inspect Citrix session logs",
+          "Validate backend connectivity",
+          "Restart affected session",
+          "Escalate if latency > 500ms persists"
+        ]
+      }
+    ]
+  },
+  {
+    "report_id": "report_1774492362",
+    "generated_at": "2026-03-26T08:02:42.203315",
+    "severity": "critical",
+    "user_details": {
+      "id": "user_002",
+      "name": "Sneha Reddy",
+      "email": "sneha@example.com",
+      "role": "employee",
+      "system_id": "VDI-AP-1045",
+      "session_id": "CTX-SES-889245",
+      "created_at": "2026-02-10T09:20:00Z",
+      "active": true
+    },
+    "issue_summary": "my session has been freezing continuously for a while now",
+    "duration": {
+      "detected": false,
+      "message": "Could not determine issue duration"
+    },
+    "crash_details": [
+      {
+        "id": "crash_002",
+        "timestamp": "2026-03-25T08:05:10Z",
+        "user_id": "user_002",
+        "system_id": "VDI-AP-1045",
+        "session_id": "CTX-SES-889245",
+        "environment": "Citrix VDI",
+        "host_server": "CTX-HOST-02",
+        "application": "Chrome",
+        "severity": "critical",
+        "error_code": "CTX-NETWORK-TIMEOUT",
+        "error_message": "Session freeze due to network timeout",
+        "session_state": "Frozen",
+        "latency_ms": 850,
+        "resolved": true
+      }
+    ],
+    "root_cause_analysis": {
+      "raw_output": "```json\n{\n  \"root_cause\": \"Network congestion spike\",\n  \"confidence\": \"medium\",\n  \"change_impact\": \"Optimized routing to reduce latency for affected host CTX-HOST-02\",\n  \"failure_pattern\": \"Change after crash \u2192 fix attempt\",\n  \"key_observations\": [\n    \"Chrome application crash with error code CTX-NETWORK-TIMEOUT\",\n    \"Session state was Frozen at the time of crash\",\n    \"High latency of 850ms\",\n    \"Change made 54.83 minutes after crash to optimize routing\"\n  ],\n  \"recommended_fix\": [\n    \"Monitor network congestion and adjust routing as needed\",\n    \"Verify that the optimized routing change resolves the issue\",\n    \"Consider implementing additional measures to prevent network congestion spikes\"\n  ]\n}\n```"
+    },
+    "engineer_actions": [
+      {
+        "issue": "VDI session freeze due to network latency",
+        "steps": [
+          "Check network latency metrics",
+          "Inspect Citrix session logs",
+          "Validate backend connectivity",
+          "Restart affected session",
+          "Escalate if latency > 500ms persists"
+        ]
+      }
+    ]
+  }
+]
